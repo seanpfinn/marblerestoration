@@ -1,0 +1,79 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600&family=Barlow:wght@400;500;600&family=Spectral:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1200px;height:630px;overflow:hidden;background:#111316}
+#st{position:relative;width:1200px;height:630px;overflow:hidden;color:#f3f1ec;font-family:Barlow,sans-serif;background:#111316 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='700' viewBox='0 0 900 700'%3E%3Cg fill='none' stroke='%23e9edf0' stroke-linecap='round'%3E%3Cpath d='M-40 120C120 160 210 90 330 170S520 330 640 300 820 380 960 330' stroke-width='1.2' opacity='.1'/%3E%3Cpath d='M-20 480C140 420 260 520 380 470S560 380 700 440 880 410 940 470' stroke-width='.8' opacity='.09'/%3E%3Cpath d='M180 -20C210 90 170 180 240 260S300 420 260 520 310 640 290 720' stroke-width='.7' opacity='.08'/%3E%3C/g%3E%3C/svg%3E") 0 0/900px 700px}
+.brand{position:absolute;left:64px;top:52px;display:flex;align-items:center;gap:14px;will-change:transform,opacity;--lg-gap:#111316;--lg-inc:#c9cdd2}
+.brand svg{width:54px;height:62px}
+.brand b{font:600 26px/1 Spectral,serif;letter-spacing:-.01em}
+.brand small{display:block;font:600 13px/1 'Barlow Semi Condensed';letter-spacing:.12em;text-transform:uppercase;color:rgba(243,241,236,.76);margin-top:7px}
+h1{position:absolute;left:64px;top:170px;font:600 60px/1.02 Spectral,serif;letter-spacing:-.028em;width:520px}
+h1 .ln{display:block;overflow:hidden;padding:.2em .14em .12em;margin:-.2em -.14em -.12em}
+h1 .ln>span{display:block;will-change:transform}
+h1 em{font-style:italic;font-weight:500;color:#B1CCD5}
+.steps{position:absolute;left:64px;top:400px;display:flex;gap:8px}
+.steps span{font:600 14px/1 'Barlow Semi Condensed';letter-spacing:.1em;text-transform:uppercase;padding:11px 14px;border-radius:8px;border:1px solid rgba(243,241,236,.25);color:rgba(243,241,236,.7);will-change:opacity}
+.steps span.on{background:#f3f1ec;color:#111316;border-color:#f3f1ec}
+.frame{position:absolute;left:612px;top:92px;width:540px;padding:10px;border-radius:18px;background:linear-gradient(140deg,#2a2f36,#14171a 40%,#24282e);box-shadow:0 40px 80px -30px rgba(0,0,0,.8);will-change:transform,opacity}
+.ba{position:relative;width:520px;height:386px;overflow:hidden;border-radius:12px;background:#1d2024}
+.ba img{position:absolute;top:0;height:100%;width:200%;max-width:none;object-fit:cover}
+#imB{left:0}#imA{left:-100%}
+.line{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:#fff;will-change:transform}
+.pad{position:absolute;top:50%;left:0;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:radial-gradient(circle,#fff 0 6px,transparent 7px),repeating-conic-gradient(from 0deg,rgba(255,255,255,.18) 0 6deg,transparent 6deg 18deg),#1f6fd0;border:3px solid #fff;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.cap{position:absolute;left:622px;top:504px;font-size:16px;color:rgba(243,241,236,.76);will-change:opacity}
+.cap b{color:#f3f1ec}
+.cap i{font-family:Spectral,serif;font-weight:500;color:#f3f1ec;margin-left:10px}
+.cap .k{font:600 12px/1 'Barlow Semi Condensed';letter-spacing:.12em;text-transform:uppercase;background:#262a30;padding:5px 8px;border-radius:4px;margin-left:14px;color:#fff;font-style:normal}
+.tick{position:absolute;left:0;right:0;bottom:0;height:52px;background:#0161C9;overflow:hidden;will-change:transform}
+.tick div{position:absolute;top:0;left:0;white-space:nowrap;font:600 17px/52px 'Barlow Semi Condensed';letter-spacing:.1em;text-transform:uppercase;color:#fff;will-change:transform}
+.tbar{position:absolute;left:64px;top:470px;width:470px;display:flex;align-items:center;gap:4px;padding:6px;border-radius:20px;background:#1d2126;box-shadow:0 18px 40px -12px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.08);will-change:transform,opacity}
+.tbar .lg{width:44px;height:44px;border-radius:14px;background:#B1CCD5;display:grid;place-items:center;--mk-bar:#6F6F6F}
+.tbar .lg svg{width:28px;height:28px}
+.tbar .i{flex:1;text-align:center;font:600 12px/1 'Barlow Semi Condensed';letter-spacing:.08em;text-transform:uppercase;color:rgba(243,241,236,.76)}
+.tbar .i.on{color:#fff}
+.tbar .c{background:#0161C9;color:#fff;font:600 15px/1 Barlow;padding:15px 18px;border-radius:14px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>{{LOGO}}{{MARK}}</defs></svg>
+<div id="st">
+  <div class="brand" id="brand"><svg><use href="#brand-logo"/></svg><span><b>ABC Stone Inc.</b><small>Marble restoration · NYC</small></span></div>
+  <h1><span class="ln"><span>From complex</span></span><span class="ln"><span>restoration to</span></span><span class="ln"><span><em>simple polishing.</em></span></span></h1>
+  <div class="steps" id="steps"><span>Grind</span><span>Hone</span><span>Polish</span><span>Buff</span></div>
+  <div class="frame" id="frame"><div class="ba"><img id="imB" src="og-hero.jpg"><img id="imA" src="og-hero.jpg"><div class="line" id="line"><div class="pad" id="pad"></div></div></div></div>
+  <div class="cap" id="cap"><b>Mangiarotti table</b> · Nero Marquina · Tribeca <span class="k">Honest note</span><i>The line still shows.</i></div>
+  <div class="tbar" id="tbar"><div class="lg"><svg><use href="#brand-mark"/></svg></div><div class="i">Fixes</div><div class="i on">Work</div><div class="i">Call</div><div class="c">Free estimate</div></div>
+  <div class="tick" id="tick"><div id="tt"></div></div>
+</div>
+<script>
+const seg='ABC Stone Inc.  ·  Call (800) 347-3182  ·  Text (347) 699-6090  ·  Cracks  ·  Chips  ·  Etches  ·  Stains  ·  Table coatings  ·  On-site cutting  ·  Email photos for a free estimate  ·  ';
+const tt=document.getElementById('tt');tt.textContent=seg.repeat(6);tt.style.whiteSpace='pre';
+const W=520;const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const E=t=>1-Math.pow(1-t,3);
+const spr=x=>x<=0?0:1-Math.exp(-6.5*x)*Math.cos(9*x);
+const fade=(t,s,d=.25)=>cl((t-s)/d);
+const $=i=>document.getElementById(i);
+const lns=[...document.querySelectorAll('h1 .ln>span')],steps=[...document.querySelectorAll('#steps span')];
+let segW=0;
+function setX(p){const x=p/100*W;$('line').style.transform=`translate3d(${x}px,0,0)`;$('imA').style.clipPath=`inset(0 ${50-p/2}% 0 50%)`;}
+window.render=function(t){
+  if(!segW){segW=tt.getBoundingClientRect().width/6}
+  // frame
+  const fs=spr((t-.1)/1.1);$('frame').style.opacity=fade(t,.1,.35);$('frame').style.transform=`translate3d(0,${(1-fs)*40}px,0) scale(${.96+.04*fs})`;
+  // brand
+  const bs=E(cl((t-.5)/.7));$('brand').style.opacity=fade(t,.5,.3);$('brand').style.transform=`translate3d(0,${(1-bs)*-18}px,0)`;
+  lns.forEach((l,i)=>{const k=E(cl((t-.8-i*.12)/.8));l.style.transform=`translate3d(0,${(1-k)*105}%,0)`});
+  // sweep
+  let p;const s0=1.9,s1=4.3,s2=5.6;
+  if(t<s0)p=0;else if(t<s1)p=100*(.5-.5*Math.cos(Math.PI*(t-s0)/(s1-s0)));else{const k=(t-s1)/(s2-s1);p=100-45*spr(k*1.3)} 
+  setX(p);
+  const prog=t<s1?p:100;steps.forEach((s,i)=>s.classList.toggle('on',prog>=[18,42,68,92][i]&&t>=s0));
+  $('steps').style.opacity=fade(t,1.5,.3);
+  $('cap').style.opacity=fade(t,5.2,.3);
+  $('pad').style.transform=`rotate(${t>=s0&&t<s2?(t-s0)*540:0}deg)`;
+  // ticker: 60px/s, whole px per frame
+  const ts=spr((t-.9)/.8);$('tick').style.transform=`translate3d(0,${(1-cl(ts))*52}px,0)`;
+  const f=Math.max(0,Math.round((t-.9)*60));$('tt').style.transform=`translate3d(${-(f%Math.round(segW))}px,0,0)`;
+  // tab bar last
+  const tb=spr((t-6.0)/.9);$('tbar').style.opacity=fade(t,6.0,.25);$('tbar').style.transform=`translate3d(0,${(1-tb)*60}px,0)`;
+};
+render(0);
+</script></body></html>
